@@ -38,7 +38,8 @@ An interactive HR Analytics Dashboard developed using Power BI to analyze employ
 
 ## Dashboard Preview
 
-![HR Analytics Dashboard](Dashboard_Preview.png)
+![HR Analytics Dashboard](PowerBI%20dashboard/Dashboard_Preview.png)
+
 
 ## Conclusion
 This dashboard helps HR teams understand workforce patterns, identify attrition trends and support data-driven decision-making.
